@@ -70,6 +70,26 @@ My goal is to design and implement reliable, scalable, and secure infrastructure
 
 ---
 
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Prashantvicky24&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashantvicky24&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+</p>
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Prashantvicky24&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Prashantvicky24&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
+
 ### 🤝 Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prashantvicky24)
